@@ -1,0 +1,5 @@
+interface:
+  display_name: "Obsidian 学习笔记"
+  short_description: "按授权整理编程、IT 与人工智能学习笔记，维护正文、索引和链接"
+policy:
+  allow_implicit_invocation: false

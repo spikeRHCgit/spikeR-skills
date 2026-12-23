@@ -1,0 +1,5 @@
+interface:
+  display_name: "技术教学与续讲"
+  short_description: "只读进行代码单点解惑、系统概念教学、源码拆解与跨会话续讲，不自动写入笔记"
+policy:
+  allow_implicit_invocation: true
